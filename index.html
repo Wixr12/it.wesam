@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>وسام العبدالله (@it.wesam) | نبذة عن الحساب والمالك</title>
+
+  <!-- أيقونة الموقع وأيقونة آيفون بنفس شعار الحساب الدائري السيبراني -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Cdefs%3E%3ClinearGradient id='ringGrad' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2300D9FF'/%3E%3Cstop offset='52%25' stop-color='%231677FF'/%3E%3Cstop offset='100%25' stop-color='%23A855F7'/%3E%3C/linearGradient%3E%3ClinearGradient id='markGrad' x1='15%25' y1='15%25' x2='85%25' y2='85%25'%3E%3Cstop offset='0%25' stop-color='%2300D9FF'/%3E%3Cstop offset='100%25' stop-color='%23C084FC'/%3E%3C/linearGradient%3E%3CradialGradient id='coreGlow' cx='50%25' cy='45%25' r='55%25'%3E%3Cstop offset='0%25' stop-color='%231677FF' stop-opacity='0.28'/%3E%3Cstop offset='70%25' stop-color='%23080B12' stop-opacity='0.95'/%3E%3Cstop offset='100%25' stop-color='%23080B12' stop-opacity='1'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='64' cy='64' r='60' fill='url(%23coreGlow)' stroke='url(%23ringGrad)' stroke-width='6'/%3E%3Ccircle cx='64' cy='64' r='50' fill='none' stroke='%2300D9FF' stroke-opacity='0.22' stroke-width='1.5' stroke-dasharray='7 6'/%3E%3Cpath d='M45 47L27 64L45 81' fill='none' stroke='url(%23markGrad)' stroke-width='7.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M83 47L101 64L83 81' fill='none' stroke='url(%23markGrad)' stroke-width='7.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cline x1='71' y1='40' x2='57' y2='88' stroke='%2300D9FF' stroke-width='6.5' stroke-linecap='round'/%3E%3Ccircle cx='64' cy='14' r='3.5' fill='%2300D9FF'/%3E%3Ccircle cx='64' cy='114' r='3.5' fill='%23A855F7'/%3E%3C/svg%3E"
+  />
+  <link
+    rel="apple-touch-icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Cdefs%3E%3ClinearGradient id='ringGrad' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2300D9FF'/%3E%3Cstop offset='52%25' stop-color='%231677FF'/%3E%3Cstop offset='100%25' stop-color='%23A855F7'/%3E%3C/linearGradient%3E%3ClinearGradient id='markGrad' x1='15%25' y1='15%25' x2='85%25' y2='85%25'%3E%3Cstop offset='0%25' stop-color='%2300D9FF'/%3E%3Cstop offset='100%25' stop-color='%23C084FC'/%3E%3C/linearGradient%3E%3CradialGradient id='coreGlow' cx='50%25' cy='45%25' r='55%25'%3E%3Cstop offset='0%25' stop-color='%231677FF' stop-opacity='0.28'/%3E%3Cstop offset='70%25' stop-color='%23080B12' stop-opacity='0.95'/%3E%3Cstop offset='100%25' stop-color='%23080B12' stop-opacity='1'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='64' cy='64' r='60' fill='url(%23coreGlow)' stroke='url(%23ringGrad)' stroke-width='6'/%3E%3Ccircle cx='64' cy='64' r='50' fill='none' stroke='%2300D9FF' stroke-opacity='0.22' stroke-width='1.5' stroke-dasharray='7 6'/%3E%3Cpath d='M45 47L27 64L45 81' fill='none' stroke='url(%23markGrad)' stroke-width='7.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M83 47L101 64L83 81' fill='none' stroke='url(%23markGrad)' stroke-width='7.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cline x1='71' y1='40' x2='57' y2='88' stroke='%2300D9FF' stroke-width='6.5' stroke-linecap='round'/%3E%3Ccircle cx='64' cy='14' r='3.5' fill='%2300D9FF'/%3E%3Ccircle cx='64' cy='114' r='3.5' fill='%23A855F7'/%3E%3C/svg%3E"
+  />
+
+  <!-- استيراد خط Cairo العربي وخط JetBrains Mono للتفاصيل التقنية -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- مكتبة Tailwind CSS للتصميم المتجاوب (Mobile-First) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cyber: {
+              bg: '#080B12',
+              surface: '#0C1220',
+              card: '#10182B',
+              cyan: '#00D9FF',
+              blue: '#1677FF',
+              purple: '#9D4EDD',
+              muted: '#A7B0C0',
+            }
+          },
+          fontFamily: {
+            cairo: ['Cairo', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          boxShadow: {
+            'cyan-glow': '0 0 24px rgba(0, 217, 255, 0.24)',
+            'purple-glow': '0 0 24px rgba(157, 78, 221, 0.24)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* الخلفية الداكنة والشبكة الهندسية السيبرانية */
+    body {
+      background-color: #080B12;
+      color: #FFFFFF;
+      font-family: 'Cairo', sans-serif;
+      overflow-x: hidden;
+    }
+
+    .cyber-grid {
+      background-image:
+        radial-gradient(circle at 15% 12%, rgba(0, 217, 255, 0.12) 0%, transparent 38%),
+        radial-gradient(circle at 85% 22%, rgba(157, 78, 221, 0.13) 0%, transparent 40%),
+        radial-gradient(circle at 50% 90%, rgba(22, 119, 255, 0.09) 0%, transparent 45%),
+        linear-gradient(to right, rgba(22, 119, 255, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(22, 119, 255, 0.06) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 100% 100%, 38px 38px, 38px 38px;
+      background-attachment: fixed;
+    }
+
+    /* إطار HUD بزوايا مقطوعة خفيفة ومتناسقة */
+    .hud-card {
+      background: linear-gradient(150deg, rgba(16, 24, 43, 0.9) 0%, rgba(10, 16, 30, 0.95) 100%);
+      border: 1px solid rgba(0, 217, 255, 0.22);
+      clip-path: polygon(
+        14px 0%, calc(100% - 14px) 0%,
+        100% 14px, 100% calc(100% - 14px),
+        calc(100% - 14px) 100%, 14px 100%,
+        0% calc(100% - 14px), 0% 14px
+      );
+      transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .hud-card:hover {
+      border-color: rgba(0, 217, 255, 0.55);
+      box-shadow: 0 0 26px rgba(0, 217, 255, 0.14);
+      transform: translateY(-2px);
+    }
+
+    .hud-hero-border {
+      padding: 1.5px;
+      background: linear-gradient(135deg, rgba(0, 217, 255, 0.75), rgba(22, 119, 255, 0.45), rgba(157, 78, 221, 0.75));
+      clip-path: polygon(
+        20px 0%, calc(100% - 20px) 0%,
+        100% 20px, 100% calc(100% - 20px),
+        calc(100% - 20px) 100%, 20px 100%,
+        0% calc(100% - 20px), 0% 20px
+      );
+    }
+
+    .hud-hero-surface {
+      background: radial-gradient(circle at top right, rgba(0, 217, 255, 0.08), transparent 55%),
+                  radial-gradient(circle at bottom left, rgba(157, 78, 221, 0.09), transparent 55%),
+                  #0C1220;
+      clip-path: polygon(
+        19px 0%, calc(100% - 19px) 0%,
+        100% 19px, 100% calc(100% - 19px),
+        calc(100% - 19px) 100%, 19px 100%,
+        0% calc(100% - 19px), 0% 19px
+      );
+    }
+
+    .accent-gradient-text {
+      background: linear-gradient(90deg, #00D9FF 0%, #5CE1E6 50%, #B875FF 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+
+<body class="cyber-grid min-h-screen flex flex-col justify-between antialiased selection:bg-cyber-cyan selection:text-cyber-bg">
+
+  <!-- ==================== الشريط العلوي البسيط ==================== -->
+  <header class="sticky top-0 z-30 backdrop-blur-xl bg-[#080B12]/85 border-b border-cyber-cyan/15">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-3">
+      <!-- الشعار الدائري المطابق لصورة الحساب -->
+      <a href="#top" class="flex items-center gap-3 min-w-0">
+        <svg
+          class="w-10 h-10 sm:w-11 sm:h-11 shrink-0 rounded-full shadow-cyan-glow"
+          viewBox="0 0 128 128"
+          role="img"
+          aria-label="شعار حساب وسام العبدالله @it.wesam"
+        >
+          <defs>
+            <linearGradient id="headerRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#00D9FF" />
+              <stop offset="52%" stop-color="#1677FF" />
+              <stop offset="100%" stop-color="#A855F7" />
+            </linearGradient>
+            <linearGradient id="headerMarkGrad" x1="15%" y1="15%" x2="85%" y2="85%">
+              <stop offset="0%" stop-color="#00D9FF" />
+              <stop offset="100%" stop-color="#C084FC" />
+            </linearGradient>
+            <radialGradient id="headerCoreGlow" cx="50%" cy="45%" r="55%">
+              <stop offset="0%" stop-color="#1677FF" stop-opacity="0.28" />
+              <stop offset="70%" stop-color="#080B12" stop-opacity="0.95" />
+              <stop offset="100%" stop-color="#080B12" stop-opacity="1" />
+            </radialGradient>
+          </defs>
+          <circle cx="64" cy="64" r="60" fill="url(#headerCoreGlow)" stroke="url(#headerRingGrad)" stroke-width="6" />
+          <circle cx="64" cy="64" r="50" fill="none" stroke="#00D9FF" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="7 6" />
+          <path d="M45 47L27 64L45 81" fill="none" stroke="url(#headerMarkGrad)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M83 47L101 64L83 81" fill="none" stroke="url(#headerMarkGrad)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" />
+          <line x1="71" y1="40" x2="57" y2="88" stroke="#00D9FF" stroke-width="6.5" stroke-linecap="round" />
+          <circle cx="64" cy="14" r="3.5" fill="#00D9FF" />
+          <circle cx="64" cy="114" r="3.5" fill="#A855F7" />
+        </svg>
+        <div class="truncate">
+          <div class="flex items-center gap-2">
+            <span class="font-bold text-sm sm:text-base text-white truncate">وسام العبدالله</span>
+            <span class="font-mono text-xs text-cyber-cyan hidden sm:inline" dir="ltr">@it.wesam</span>
+          </div>
+          <p class="font-mono text-[10px] sm:text-xs text-cyber-muted tracking-wider">EXPLORE • LEARN • CREATE</p>
+        </div>
+      </a>
+
+      <!-- روابط تنقل مختصرة وواضحة -->
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-cyber-muted">
+        <a href="#about-account" class="hover:text-cyber-cyan transition-colors">عن الحساب</a>
+        <a href="#about-owner" class="hover:text-cyber-cyan transition-colors">من هو وسام؟</a>
+        <a href="#connect" class="hover:text-cyber-cyan transition-colors">التواصل</a>
+      </nav>
+
+      <!-- زر مباشر للحساب -->
+      <a
+        href="https://instagram.com/it.wesam"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-2 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-cyber-cyan to-cyber-purple text-[#080B12] hover:opacity-95 transition-opacity shrink-0"
+      >
+        <span dir="ltr">@it.wesam</span>
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+          <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- ==================== المحتوى الرئيسي ==================== -->
+  <main id="top" class="flex-grow">
+
+    <!-- 1. بطاقة البداية: التعريف بوسام العبدالله وحساب @it.wesam -->
+    <section class="max-w-5xl mx-auto px-4 sm:px-6 pt-8 sm:pt-12 pb-8">
+      <div class="hud-hero-border shadow-cyan-glow">
+        <div class="hud-hero-surface p-6 sm:p-10 space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm">
+            <div class="flex items-center gap-3">
+              <svg
+                class="w-11 h-11 sm:w-12 sm:h-12 shrink-0 rounded-full border border-cyber-cyan/30"
+                viewBox="0 0 128 128"
+                role="img"
+                aria-label="أيقونة حساب @it.wesam"
+              >
+                <defs>
+                  <linearGradient id="heroRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#00D9FF" />
+                    <stop offset="52%" stop-color="#1677FF" />
+                    <stop offset="100%" stop-color="#A855F7" />
+                  </linearGradient>
+                  <linearGradient id="heroMarkGrad" x1="15%" y1="15%" x2="85%" y2="85%">
+                    <stop offset="0%" stop-color="#00D9FF" />
+                    <stop offset="100%" stop-color="#C084FC" />
+                  </linearGradient>
+                  <radialGradient id="heroCoreGlow" cx="50%" cy="45%" r="55%">
+                    <stop offset="0%" stop-color="#1677FF" stop-opacity="0.28" />
+                    <stop offset="70%" stop-color="#080B12" stop-opacity="0.95" />
+                    <stop offset="100%" stop-color="#080B12" stop-opacity="1" />
+                  </radialGradient>
+                </defs>
+                <circle cx="64" cy="64" r="60" fill="url(#heroCoreGlow)" stroke="url(#heroRingGrad)" stroke-width="6" />
+                <circle cx="64" cy="64" r="50" fill="none" stroke="#00D9FF" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="7 6" />
+                <path d="M45 47L27 64L45 81" fill="none" stroke="url(#heroMarkGrad)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M83 47L101 64L83 81" fill="none" stroke="url(#heroMarkGrad)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" />
+                <line x1="71" y1="40" x2="57" y2="88" stroke="#00D9FF" stroke-width="6.5" stroke-linecap="round" />
+                <circle cx="64" cy="14" r="3.5" fill="#00D9FF" />
+                <circle cx="64" cy="114" r="3.5" fill="#A855F7" />
+              </svg>
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyber-cyan/10 border border-cyber-cyan/30 text-cyber-cyan font-semibold">
+                <span class="w-2 h-2 rounded-full bg-cyber-cyan"></span>
+                حساب تقني وتعليمي • <span class="font-mono" dir="ltr">@it.wesam</span>
+              </span>
+            </div>
+            <span class="font-mono text-cyber-muted tracking-widest text-xs">EXPLORE • LEARN • CREATE</span>
+          </div>
+
+          <div class="space-y-4">
+            <h1 class="text-2xl sm:text-4xl lg:text-[2.65rem] font-black leading-snug text-white">
+              مرحباً بك في مساحة <span class="accent-gradient-text">وسام العبدالله</span> التقنية
+            </h1>
+
+            <p class="text-cyber-muted text-sm sm:text-base lg:text-lg leading-relaxed max-w-3xl">
+              أنا <strong class="text-white font-bold">وسام العبدالله</strong>، طالب وصانع محتوى تقني نشأت شغفي بالتقنية من مقاعد <strong class="text-white font-semibold">ثانوية تقنيات الحاسوب</strong> والمخابر العملية. أشارك عبر حساب <span class="font-mono text-cyber-cyan" dir="ltr">@it.wesam</span> خلاصة ما أتعلمه وأجرّبه في عتاد الحاسوب، لغات البرمجة، أساسيات الأمن السيبراني، الدوائر الإلكترونية، الشبكات، والتصوير التقني بأسلوب واضح ومباشر.
+            </p>
+          </div>
+
+          <!-- أزرار انتقال سلسة ضمن الصفحة والحساب -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
+            <a href="#about-account" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-bold text-sm bg-gradient-to-r from-cyber-cyan to-cyber-blue text-[#080B12] hover:brightness-110 transition-all">
+              <span>تعرّف على محتوى الحساب</span>
+            </a>
+            <a href="#about-owner" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-bold text-sm bg-cyber-card border border-cyber-purple/45 text-white hover:border-cyber-purple transition-all">
+              <span>من هو وسام؟</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ما الذي يقدمه الحساب (@it.wesam) -->
+    <section id="about-account" class="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-10 space-y-6">
+      <div class="space-y-2">
+        <span class="font-mono text-xs uppercase tracking-widest text-cyber-cyan">ABOUT THE ACCOUNT</span>
+        <h2 class="text-xl sm:text-3xl font-black text-white">ما الذي يقدمه حساب <span class="font-mono text-cyber-cyan" dir="ltr">@it.wesam</span>؟</h2>
+        <p class="text-cyber-muted text-sm sm:text-base max-w-2xl leading-relaxed">
+          يركّز الحساب على تبسيط المفاهيم التقنية والعملية في قوالب بصرية سهلة القراءة والحفظ، لتكون مرجعاً سريعاً لكل مهتم بالحاسوب والبرمجة.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+        <article class="hud-card p-5 sm:p-6 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <h3 class="font-bold text-base sm:text-lg text-white">البرمجة وتطوير العمل</h3>
+            <span class="font-mono text-xs px-2.5 py-1 rounded-lg bg-cyber-cyan/10 text-cyber-cyan border border-cyber-cyan/25">Code &amp; Tools</span>
+          </div>
+          <p class="text-cyber-muted text-sm leading-relaxed">
+            شروحات مختصرة للغات البرمجة، إضافات <span class="font-mono text-slate-200">VS Code</span> المفيدة، ومهارات المبرمج العملية التي تساعد على كتابة كود أنظف وفهم أعمق للأدوات.
+          </p>
+        </article>
+
+        <article class="hud-card p-5 sm:p-6 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <h3 class="font-bold text-base sm:text-lg text-white">الهاردوير والترقيات الذكية</h3>
+            <span class="font-mono text-xs px-2.5 py-1 rounded-lg bg-cyber-purple/15 text-purple-300 border border-cyber-purple/30">Hardware</span>
+          </div>
+          <p class="text-cyber-muted text-sm leading-relaxed">
+            مقارنات واضحة توضح متى تحتاج فعلاً إلى ترقية القطع ومتى يكفي التنظيف والصيانة أو ضبط النظام، لتفادي إنفاق المال في غير محله.
+          </p>
+        </article>
+
+        <article class="hud-card p-5 sm:p-6 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <h3 class="font-bold text-base sm:text-lg text-white">منشورات دوّارة (Carousels)</h3>
+            <span class="font-mono text-xs px-2.5 py-1 rounded-lg bg-cyber-blue/15 text-blue-300 border border-cyber-blue/30">Swipe Guides</span>
+          </div>
+          <p class="text-cyber-muted text-sm leading-relaxed">
+            سلاسل صور متتابعة بأسلوب سحب سهل للمقارنات، الخطوات العملية، والمفاهيم التي تستحق الحفظ والعودة إليها وقت الحاجة.
+          </p>
+        </article>
+
+        <article class="hud-card p-5 sm:p-6 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <h3 class="font-bold text-base sm:text-lg text-white">ريلز في صورة واحدة</h3>
+            <span class="font-mono text-xs px-2.5 py-1 rounded-lg bg-cyber-cyan/10 text-cyber-cyan border border-cyber-cyan/25">Single-Frame Reels</span>
+          </div>
+          <p class="text-cyber-muted text-sm leading-relaxed">
+            ملخصات بصرية مركزة ومباشرة تجمع أهم النقاط أو الأدوات في شاشة واحدة واضحة وسريعة الاستيعاب.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. من هو وسام؟ (التعريف بالمالك وخلفيته واهتماماته) -->
+    <section id="about-owner" class="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-10 space-y-6">
+      <div class="space-y-2">
+        <span class="font-mono text-xs uppercase tracking-widest text-cyber-purple">ABOUT THE OWNER</span>
+        <h2 class="text-xl sm:text-3xl font-black text-white">من هو <span class="accent-gradient-text">وسام العبدالله</span>؟</h2>
+      </div>
+
+      <div class="hud-card p-6 sm:p-8 space-y-6">
+        <p class="text-cyber-muted text-sm sm:text-base leading-relaxed">
+          بدأت رحلتي التقنية من خلال الدراسة في <strong class="text-white font-bold">ثانوية تقنيات الحاسوب</strong>، حيث جمعت بين الأساس النظري والتطبيق في المخابر العملية، وتطوّر شغفي ليشمل الجوانب الملموسة والبرمجية والمرئية للتقنية في آنٍ واحد.
+        </p>
+
+        <!-- محاور اهتمامات وسام -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+          <div class="p-4 rounded-xl bg-[#080B12]/75 border border-cyber-cyan/20 space-y-1">
+            <div class="font-bold text-sm text-white">عتاد الحاسوب (Hardware)</div>
+            <p class="text-xs text-cyber-muted leading-relaxed">فهم مكونات الأجهزة، تشخيص الأداء، واختيار القطع المناسبة للاستخدام الفعلي.</p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[#080B12]/75 border border-cyber-purple/20 space-y-1">
+            <div class="font-bold text-sm text-white">لغات البرمجة</div>
+            <p class="text-xs text-cyber-muted leading-relaxed">بناء المنطق البرمجي، كتابة الأكواد، وتجربة الأدوات التي تسرّع التطوير.</p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[#080B12]/75 border border-cyber-cyan/20 space-y-1">
+            <div class="font-bold text-sm text-white">أساسيات الأمن السيبراني</div>
+            <p class="text-xs text-cyber-muted leading-relaxed">الوعي بأمن الأنظمة والحسابات، وفهم المبادئ الأساسية لحماية البيانات.</p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[#080B12]/75 border border-cyber-purple/20 space-y-1">
+            <div class="font-bold text-sm text-white">الإلكترونيات والدوائر</div>
+            <p class="text-xs text-cyber-muted leading-relaxed">الاهتمام بكيفية عمل المكونات والدارات الإلكترونية خلف الأجهزة الحديثة.</p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[#080B12]/75 border border-cyber-cyan/20 space-y-1">
+            <div class="font-bold text-sm text-white">الشبكات</div>
+            <p class="text-xs text-cyber-muted leading-relaxed">فهم آلية اتصال الأجهزة وتبادل البيانات واستكشاف مشكلات الشبكات.</p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[#080B12]/75 border border-cyber-purple/20 space-y-1">
+            <div class="font-bold text-sm text-white">التصوير التقني والهوية البصرية</div>
+            <p class="text-xs text-cyber-muted leading-relaxed">الجمع بين الدقة التقنية والذائقة البصرية في تقديم المحتوى والصور.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. روابط التواصل ومتابعة الحساب -->
+    <section id="connect" class="max-w-5xl mx-auto px-4 sm:px-6 pt-8 pb-14 space-y-6">
+      <div class="space-y-2">
+        <span class="font-mono text-xs uppercase tracking-widest text-cyber-cyan">CONNECT</span>
+        <h2 class="text-xl sm:text-3xl font-black text-white">تواصل وتابع الجديد</h2>
+        <p class="text-cyber-muted text-sm sm:text-base">
+          كل الشروحات والمنشورات الجديدة تُنشر مباشرة عبر الحساب الرسمي.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <!-- بطاقة إنستغرام الرئيسية -->
+        <a
+          href="https://instagram.com/it.wesam"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hud-card p-5 sm:p-6 flex items-center justify-between gap-4 group"
+        >
+          <div class="flex items-center gap-3.5 min-w-0">
+            <svg
+              class="w-11 h-11 shrink-0 rounded-full"
+              viewBox="0 0 128 128"
+              role="img"
+              aria-hidden="true"
+            >
+              <defs>
+                <linearGradient id="cardRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#00D9FF" />
+                  <stop offset="52%" stop-color="#1677FF" />
+                  <stop offset="100%" stop-color="#A855F7" />
+                </linearGradient>
+                <linearGradient id="cardMarkGrad" x1="15%" y1="15%" x2="85%" y2="85%">
+                  <stop offset="0%" stop-color="#00D9FF" />
+                  <stop offset="100%" stop-color="#C084FC" />
+                </linearGradient>
+                <radialGradient id="cardCoreGlow" cx="50%" cy="45%" r="55%">
+                  <stop offset="0%" stop-color="#1677FF" stop-opacity="0.28" />
+                  <stop offset="70%" stop-color="#080B12" stop-opacity="0.95" />
+                  <stop offset="100%" stop-color="#080B12" stop-opacity="1" />
+                </radialGradient>
+              </defs>
+              <circle cx="64" cy="64" r="60" fill="url(#cardCoreGlow)" stroke="url(#cardRingGrad)" stroke-width="6" />
+              <circle cx="64" cy="64" r="50" fill="none" stroke="#00D9FF" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="7 6" />
+              <path d="M45 47L27 64L45 81" fill="none" stroke="url(#cardMarkGrad)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M83 47L101 64L83 81" fill="none" stroke="url(#cardMarkGrad)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" />
+              <line x1="71" y1="40" x2="57" y2="88" stroke="#00D9FF" stroke-width="6.5" stroke-linecap="round" />
+              <circle cx="64" cy="14" r="3.5" fill="#00D9FF" />
+              <circle cx="64" cy="114" r="3.5" fill="#A855F7" />
+            </svg>
+            <div class="space-y-1 min-w-0">
+              <div class="font-mono text-xs text-cyber-cyan" dir="ltr">INSTAGRAM • @it.wesam</div>
+              <div class="font-bold text-base sm:text-lg text-white group-hover:text-cyber-cyan transition-colors truncate">
+                متابعة حساب وسام العبدالله
+              </div>
+              <p class="text-xs sm:text-sm text-cyber-muted">
+                منشورات دوّارة، ريلز، وأفكار تقنية يومية في البرمجة والهاردوير.
+              </p>
+            </div>
+          </div>
+          <span class="w-10 h-10 rounded-xl bg-cyber-cyan/10 border border-cyber-cyan/30 flex items-center justify-center text-cyber-cyan shrink-0">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17L17 7"></path>
+              <path d="M7 7h10v10"></path>
+            </svg>
+          </span>
+        </a>
+
+        <!-- بطاقة نسخ رابط الحساب -->
+        <button
+          type="button"
+          onclick="copyHandle()"
+          class="hud-card p-5 sm:p-6 flex items-center justify-between gap-4 text-right group w-full"
+        >
+          <div class="space-y-1">
+            <div class="font-mono text-xs text-purple-300">HANDLE • QUICK COPY</div>
+            <div id="copyLabel" class="font-bold text-base sm:text-lg text-white group-hover:text-purple-300 transition-colors">
+              نسخ اسم الحساب (<span class="font-mono" dir="ltr">@it.wesam</span>)
+            </div>
+            <p class="text-xs sm:text-sm text-cyber-muted">
+              انسخ المعرّف بضغطة واحدة لمشاركته أو البحث عنه مباشرة.
+            </p>
+          </div>
+          <span class="w-10 h-10 rounded-xl bg-cyber-purple/15 border border-cyber-purple/35 flex items-center justify-center text-purple-300 shrink-0">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+              <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+            </svg>
+          </span>
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== الفوتر ==================== -->
+  <footer class="border-t border-cyber-cyan/15 bg-[#060910]/90">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-right">
+      <div>
+        <div class="font-bold text-sm text-white">وسام العبدالله — <span class="font-mono text-cyber-cyan" dir="ltr">@it.wesam</span></div>
+        <div class="font-mono text-xs text-cyber-muted tracking-wider mt-0.5">EXPLORE • LEARN • CREATE</div>
+      </div>
+      <div class="text-xs text-cyber-muted">
+        © <span id="year"></span> وسام العبدالله. جميع الحقوق محفوظة.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // تعيين السنة الحالية تلقائياً
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // نسخ معرّف الحساب @it.wesam مع إشعار بصري بسيط داخل الزر
+    function copyHandle() {
+      const handle = '@it.wesam';
+      const labelEl = document.getElementById('copyLabel');
+
+      const showCopied = () => {
+        const originalHtml = labelEl.innerHTML;
+        labelEl.innerHTML = 'تم نسخ <span class="font-mono text-cyber-cyan" dir="ltr">@it.wesam</span> بنجاح';
+        setTimeout(() => {
+          labelEl.innerHTML = originalHtml;
+        }, 2000);
+      };
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(handle).then(showCopied).catch(() => {
+          fallbackCopy(handle, showCopied);
+        });
+      } else {
+        fallbackCopy(handle, showCopied);
+      }
+    }
+
+    function fallbackCopy(text, callback) {
+      try {
+        const tempInput = document.createElement('input');
+        tempInput.value = text;
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+        callback();
+      } catch (err) {
+        // تجاهل الخطأ بهدوء دون إظهار نوافذ منبثقة
+      }
+    }
+  </script>
+</body>
+</html>
